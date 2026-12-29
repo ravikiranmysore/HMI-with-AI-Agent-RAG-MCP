@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configure CMake
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release -DUSE_GTEST=ON -DBUILD_GUI=OFF
+
+      - name: Build
+        run: cmake --build build --parallel
+
+      - name: Run C++ unit tests, SIL scenarios, and Python RAG/Agent tests
+        run: ctest --test-dir build --output-on-failure
+
+      - name: Upload HTML scenario report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hmi-scenario-report
+          path: build/report.html
+          if-no-files-found: ignore
