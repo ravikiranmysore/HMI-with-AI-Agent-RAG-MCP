@@ -1,6 +1,9 @@
-# Car HMI / Infotainment Demo — RAG, AI Agent, MCP & C++17
+# Car HMI / Infotainment Demo - RAG, AI Agent, MCP & C++17
 
 [![CI](https://github.com/ravikiranmysore/HMI-with-AI-Agent-RAG-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ravikiranmysore/HMI-with-AI-Agent-RAG-MCP/actions/workflows/ci.yml)
+
+![Car HMI dashboard — Grounded RAG](docs/screenshots/hmi_grounded.png)
+![Car HMI safety lockout and abstention](docs/screenshots/hmi_safety.png)
 
 Think of this project as a **mini smart car dashboard** running on your computer instead of a real car — built to show how **C++ safety code**, **offline RAG**, **AI agents**, **MCP**, **automated testing**, and **CI** all work together safely.
 
