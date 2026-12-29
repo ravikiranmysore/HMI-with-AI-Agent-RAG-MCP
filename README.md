@@ -1,5 +1,7 @@
 # Car HMI / Infotainment Demo - RAG, AI Agent, MCP & C++17
 
+Built a simulated Car HMI / Infotainment system in C++17 and Qt 6 Quick (QML) featuring an offline BM25 RAG knowledge base with citation/abstention guardrails, a tool-using AI assistant agent with trace logging, a scoped Python MCP server for Antigravity IDE, requirement-linked GoogleTest unit tests, a deterministic SIL-style CSV harness, and GitHub Actions CI on every push.
+
 [![CI](https://github.com/ravikiranmysore/HMI-with-AI-Agent-RAG-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ravikiranmysore/HMI-with-AI-Agent-RAG-MCP/actions/workflows/ci.yml)
 
 ![Car HMI dashboard — Grounded RAG](docs/screenshots/hmi_grounded.png)
