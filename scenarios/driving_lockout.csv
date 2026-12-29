@@ -1,0 +1,7 @@
+time_ms,speed_kmh,gear,warning,bus_ok,req_screen,req_temp_c,req_vol,req_mode,exp_screen,exp_temp_c,exp_vol,exp_mode,exp_warn,exp_safe
+0,0,D,0,1,Video,22,40,Normal,Home,22,40,Normal,0,0
+100,5.1,D,0,1,Settings,22,40,Normal,Home,22,40,Normal,0,0
+200,45,D,0,1,Pairing,22,40,Sport,Home,22,40,Sport,0,0
+300,80,D,0,1,Navigation,22,50,Sport,Navigation,22,50,Sport,0,0
+400,5,D,0,1,Settings,22,50,Normal,Settings,22,50,Normal,0,0
+500,5,P,0,1,Video,22,50,Normal,Video,22,50,Normal,0,0
